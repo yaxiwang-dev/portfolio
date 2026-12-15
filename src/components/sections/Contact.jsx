@@ -37,6 +37,18 @@ export const Contact = () => {
             <RevealOnScroll>
                 <div className="px-4 md:w-150">
                     <h2 className="text-3xl font-bold mb-8 bg-gradient-to-r from-blue-500 to-cyan-400 bg-clip-text text-transparent text-center">Get In Touch</h2>
+                    <div className="mb-8 text-center text-gray-300 space-y-2">
+                        <p>
+                            <a href="mailto:whangyasy@gmail.com" className="text-blue-400 hover:text-blue-300 transition-colors">whangyasy@gmail.com</a>
+                        </p>
+                        <p className="space-x-4">
+                            <a href="https://www.linkedin.com/in/yasy-whang/" target="_blank" rel="noopener noreferrer" className="text-blue-400 hover:text-blue-300 transition-colors">LinkedIn</a>
+                            <a href="https://github.com/yaxiwang-dev" target="_blank" rel="noopener noreferrer" className="text-blue-400 hover:text-blue-300 transition-colors">GitHub</a>
+                        </p>
+                        <p className="text-gray-500 text-sm">
+                            Phnom Penh, Cambodia · Remote / part-time (20 hrs/week, UTC+7)
+                        </p>
+                    </div>
                     <form className="space-y-6" onSubmit={handleSubmit}>
                         <div className="relative">
                             <input 

@@ -3,14 +3,17 @@ import { Slider } from "../Slider.jsx";
 
 export const Home = () => {
     return (
-        <section id="home" className="min-h-screen flex items-center justify-center relative">
+        <section id="home" className="min-h-[65svh] md:min-h-screen pt-16 md:pt-0 flex items-center justify-center relative">
             <RevealOnScroll>
                 <div className="text-center z-10 px-4">
                     <h1 className="text-5xl md:text-7xl font-bold mb-6 bg-gradient-to-r from-blue-500 to-cyan-400 bg-clip-text text-transparent leading-right">
                         Hi, I'm Yaxi
                     </h1>
-                    <p className="text-gray-400 text-lg mb-8 max-w-lg mx-auto">
-                        Full Stack Developer | ERP Enthusiast
+                    <p className="text-gray-400 text-lg mb-2 max-w-2xl mx-auto">
+                        Senior Odoo Developer | Python · Odoo (v14–19) · OWL/POS · Integrations
+                    </p>
+                    <p className="text-gray-500 text-sm mb-8 max-w-2xl mx-auto">
+                        Phnom Penh, Cambodia · Open to remote / part-time (20 hrs/week, UTC+7)
                     </p>
                     <div className="flex justify-center space-x-4">
                         <a href="#projects" 

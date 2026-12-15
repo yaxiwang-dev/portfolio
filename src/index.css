@@ -53,10 +53,13 @@ html, body {
 
 @keyframes scroll {
     0% { transform: translateX(0); }
-    100% { transform: translateX(calc(-100px * 8)); }
+    /* The track holds two identical sets of logos, so moving by half of its
+       own width loops back onto an identical frame with no visible jump. */
+    100% { transform: translateX(-50%); }
 }
 
 .slide-track {
     display: flex;
-    animation: scroll 10s linear infinite;
+    width: max-content;
+    animation: scroll 20s linear infinite;
 }
