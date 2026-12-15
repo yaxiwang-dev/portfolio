@@ -1,12 +1,50 @@
-# React + Vite
+# Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Personal portfolio website built with React, Vite and Tailwind CSS.
 
-Currently, two official plugins are available:
+**Live site:** https://yaxiwang-dev.github.io/portfolio/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Tech stack
 
-## Expanding the ESLint configuration
+- React 19
+- Vite
+- Tailwind CSS 4
+- EmailJS (contact form)
 
-If you are developing a production application, we recommend using TypeScript and enable type-aware lint rules. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Getting started
+
+```bash
+npm ci
+cp .env.example .env   # then fill in your EmailJS values
+npm run dev
+```
+
+### Environment variables
+
+The contact form sends email from the browser through [EmailJS](https://www.emailjs.com/).
+Set these in `.env` (local) or as repository secrets (deployment):
+
+| Variable | Description |
+| --- | --- |
+| `VITE_SERVICE_ID` | EmailJS service ID |
+| `VITE_TEMPLATE_ID` | EmailJS template ID |
+| `VITE_PUBLIC_KEY` | EmailJS public key |
+
+## Scripts
+
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the dev server |
+| `npm run build` | Build for production into `dist/` |
+| `npm run preview` | Preview the production build |
+| `npm run lint` | Run ESLint |
+
+## Deployment
+
+The site is deployed to GitHub Pages by the workflow in `.github/workflows/deploy.yml` on every push to `main`.
+
+1. In the repo, go to Settings, Pages, and set Source to **GitHub Actions**.
+2. Add the three `VITE_*` values as repository secrets (Settings, Secrets and variables, Actions).
+3. Push to `main`, or run the workflow manually from the Actions tab.
+
+The site is served from the `/portfolio/` subpath, set by `base` in `vite.config.js`. If you move to a custom domain at the root, change `base` to `'/'`.
